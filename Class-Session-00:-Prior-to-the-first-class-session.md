@@ -8,7 +8,7 @@
 
     - RStudio is a convenient GUI "front end" for working with R. You can download the free, open-source version of "RStudio Desktop" from this link: https://posit.co/download/rstudio-desktop/
     
-    - As of August 2025 the latest version of **R is 4.5.1**, and the latest version of **RStudio is 2025.05.1+513** .  If you have an older version of R on your computer make sure to update to these most recent versions.
+    - As of August 2026 the latest version of **R is 4.6.1**, and the latest version of **RStudio is 2026.08.1-195** .  If you have an older version of R on your computer make sure to update to these most recent versions.
 
     - Quarto is a markdown-based publishing system for documenting and sharing your R code. Download it from this link: https://quarto.org/docs/get-started/ 
 
