@@ -30,6 +30,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/bio724
 * [[Class Session 00: Prior to the first class session]]
 * [[Class Session 01: Course Overview and Getting Started with R]]
   * [[Lunch Session 01: Github notes]]
+<!--   
 * [[Class Session 02: Data import, data frame basics, and data types in R]]
 * [[Class Session 03: Introduction to ggplot2 and data visualization best practices]]
 * [[Class Session 04: Indexing, filtering, grouping, and summarizing]]
@@ -49,7 +50,7 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/bio724
 #### Final Project: Fall 2026
 * [[Fall 2026: Final Project Description]] 
 
-<!-- 
+
 
 ### Spring 2026
 
