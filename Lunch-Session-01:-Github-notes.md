@@ -12,7 +12,7 @@
 
 
 
-* Give Paul (Github username: pmagwene), Greg (Github username: gregwray), and Kayla (Githuber username: ktwilhoit)  access to your private repo 
+* Give Paul (Github username: pmagwene) and Greg (Github username: gregwray) access to your private repo 
 
    * From the repo webpage, click the `Settings` tab at the top, and then choose `Collaborators` and `Add people`
 
