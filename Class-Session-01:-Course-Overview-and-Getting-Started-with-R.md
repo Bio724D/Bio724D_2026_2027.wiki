@@ -6,13 +6,13 @@
 
 ## Slides and other materials
 
-* [Slides: Class Orientation and Introduction to R](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/01_Intro.pdf)
+* [Slides: Class Orientation and Introduction to R](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/slides/01_Intro.pdf)
 
 
-* [Template for Tidyverse Whirlwind Tour](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/quarto_tidyverse_tour_template.qmd)
+* [Template for Tidyverse Whirlwind Tour](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/quarto_tidyverse_tour_template.qmd)
   
 <!---
-   * [Filled out Quarto notebook for Tidyverse Whirlwind Tour](https://bio724d.github.io/Bio724D_2025_2026/quarto_tidyverse_tour_complete.html)
+   * [Filled out Quarto notebook for Tidyverse Whirlwind Tour](https://bio724d.github.io/Bio724D_2026_2027/quarto_tidyverse_tour_complete.html)
 
 
 * [Collaborative Notes Document](https://hackmd.io/5lOEmRJ7TfCs-ayqxKuYLg?view)
