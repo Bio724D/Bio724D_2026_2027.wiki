@@ -11,12 +11,11 @@
 
 * [Template for Tidyverse Whirlwind Tour](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/quarto_tidyverse_tour_template.qmd)
   
+
+   * [Rendered Quarto notebook for Tidyverse Whirlwind Tour](https://bio724d.github.io/Bio724D_2026_2027/quarto_tidyverse_tour_complete.html)
+
 <!---
-   * [Filled out Quarto notebook for Tidyverse Whirlwind Tour](https://bio724d.github.io/Bio724D_2026_2027/quarto_tidyverse_tour_complete.html)
-
-
 * [Collaborative Notes Document](https://hackmd.io/5lOEmRJ7TfCs-ayqxKuYLg?view)
-
 -->
 
 
