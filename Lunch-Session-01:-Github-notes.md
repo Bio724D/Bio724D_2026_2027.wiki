@@ -1,3 +1,5 @@
+* [Intro to Git and Github Slides](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/Bio724_git_and_github_slides.pdf)
+
 * Create a free account on [Github](https://github.com/)
 
   - NOTE: Once you have an account you can also sign up for ["Github Education"](https://github.com/education) which provides free access to some additional Github services that you would normally have to pay for.  This is convenient, but is not required for the purposes of this course.
