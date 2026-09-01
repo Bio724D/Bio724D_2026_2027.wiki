@@ -24,11 +24,12 @@
    * [Rendered template for data import and data frame manipulation](https://bio724d.github.io/Bio724D_2026_2027/import_basic_dplyr_template.html)
 -->
 
-* Documentation
-
-   * [readr](https://readr.tidyverse.org/)
+* Tidyverse Documentation
 
    * [dplyr](https://dplyr.tidyverse.org/)
+   * [readr](https://readr.tidyverse.org/)
+
+
 
 <!---
  * [Filled out Quarto document on data import and dplyr basics](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/class_notes/import_basic_dplyr_complete.qmd)
