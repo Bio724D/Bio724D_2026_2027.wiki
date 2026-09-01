@@ -11,10 +11,9 @@
   
 * [Quarto template for data types and data structures](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/02_datatypes_template.qmd)
 
-<!---
   * [Filled out Quarto document on data types and data structures](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/class_notes/02_datatypes_complete.qmd)
 
-
+<!---
 * [Slides: Data frames](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/slides/02_slides-dataframes-lists-indexing.pdf)
 -->
 
