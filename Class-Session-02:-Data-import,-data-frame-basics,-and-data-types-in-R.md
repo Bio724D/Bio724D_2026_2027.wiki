@@ -13,11 +13,12 @@
 
 <!---
   * [Filled out Quarto document on data types and data structures](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/class_notes/02_datatypes_complete.qmd)
--->
+
 
 * [Slides: Data frames](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/slides/02_slides-dataframes-lists-indexing.pdf)
+-->
 
-* [Quarto template for data import and data frame manipulation](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/import_basic_dplyr_template.qmd)
+* [Notes on basics of data frame manipulation using the tidyverse](https://bio724d.github.io/Bio724D_2026_2027/02_import_basic_dplyr_template.qmd)
 
 <!---
    * [Rendered template for data import and data frame manipulation](https://bio724d.github.io/Bio724D_2026_2027/import_basic_dplyr_template.html)
