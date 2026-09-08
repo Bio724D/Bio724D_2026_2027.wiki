@@ -6,7 +6,12 @@
 
 ## Slides and Class notes
 
-* [Slides: Problem Set 02 Discussion](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/docs/problemset_discussions/20250909_problemset_02_discussion.pdf)
+* Problem Set tips:
+  * Use the [problem set template](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/templates/ProblemSet_template.qmd) so the formatting is embedded in your HTML!
+  * Polish your Markdown skills
+  * Truncate long outputs with 'head()' or similar
+  * Explore [Quarto Execution Options](https://quarto.org/docs/computations/execution-options.html) and Figure options for nicer output.
+
 
 * [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/slides/03_ggplot2_kw.pdf)
 
