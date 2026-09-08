@@ -6,30 +6,20 @@
 
 ## Slides and Class notes
 
-* [Slides: Problem Set 02 Discussion](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20250909_problemset_02_discussion.pdf)
+* [Slides: Problem Set 02 Discussion](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/docs/problemset_discussions/20250909_problemset_02_discussion.pdf)
 
-* [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/03_ggplot2_kw.pdf)
+* [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/slides/03_ggplot2_kw.pdf)
 
-* [Quarto template for ggplot2 introduction](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/03_ggplot_kw_template.qmd)
+* [Class notes on ggplot2](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/class_notes/03_ggplot2_complete.qmd)
 
-   * [Filled out class notes on ggplot2](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/class_notes/03_ggplot_kw_complete.qmd)
-
-* [In class live document](https://hackmd.io/@pmagwene/H1fd8eR9xl)
 
 
 ## Packages to install
 
-* ggbeeswarm -- a library for nice looking point clustering. https://r-charts.com/distribution/ggbeeswarm/
 * palmerpenguins -- Easy access to the penguins data set. https://allisonhorst.github.io/palmerpenguins/
-* tidyverse
-<!--* ggdist -- a library for nice distributional plots. https://mjskay.github.io/ggdist/-->
-<!--* patchwork -- a library for arranging subplots. https://patchwork.data-imaginist.com/-->
-<!--* ggtext -- HTML interface for formatting text in figures. https://wilkelab.org/ggtext/-->
-<!--* RColorBrewer -- Useful pre-built color palettes.-->
+* RColorBrewer -- Useful pre-built color palettes.
+* patchwork -- a library for arranging subplots. https://patchwork.data-imaginist.com/
 
-
-## Data for class sessions
-palmerpenguins dataset
 
 ## Readings
 
@@ -48,5 +38,5 @@ palmerpenguins dataset
 
 ## Problem Set
 
-* [Problem Set 03](https://bio724d.github.io/Bio724D_2025_2026/problem_set_03.html), **due 14 September 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 03](https://bio724d.github.io/Bio724D_2026_2027/problem_set_03.html), **due 13 September 2026**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/templates/ProblemSet_template.qmd).
