@@ -10,7 +10,7 @@
 
 * [Slides: Getting started with ggplot2](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/slides/03_ggplot2_kw.pdf)
 
-* [Class notes on ggplot2](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/class_notes/03_ggplot2_complete.qmd)
+* [Class notes on ggplot2](https://bio724d.github.io/Bio724D_2026_2027/03_ggplot2_complete.html)
 
 
 
