@@ -6,24 +6,20 @@
 
 ## Slides and Class notes
 
-* [Problem Set 03 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/problemset_discussions/20250916_problemset_03_discussion.pdf)
+* [Problem Set 03 Discussion Slides](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/docs/problemset_discussions/problemset_03_discussion.pdf)
 
 
-* [Indexing and filtering slides](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/04_index%26filter.pdf)
+* [Indexing and filtering slides](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/04_index%26filter.pdf)
 
-   * [Quarto template for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/04_index&filter_template.qmd)
+   * [Quarto template for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/04_index&filter_template.qmd)
 
   <!-- * [Quarto completed workbook for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/04_index_filter_complete.qmd) -->
 
 
-* [Grouping and summarizing notes](https://bio724d.github.io/Bio724D_2025_2026/grouping_summarizing.html)
+* [Grouping and summarizing notes](https://bio724d.github.io/Bio724D_2026_2027/grouping_summarizing.html)
 
-   * [Quarto document for grouping and summarizing notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/class_notes/04_grouping_summarizing/grouping_summarizing.qmd)
+   * [Quarto document for grouping and summarizing notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/04_grouping_summarizing/grouping_summarizing.qmd)
 
-* [Live Notes Document](https://hackmd.io/Z4gtK_j-Rt283QP30zyXDg?view)
-
-
-* [Data Lunch Slides - Kayla Wilhoit](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/slides/20250917_Kayla_Wilhoit_data_lunch_presentation.pdf)
 
 ## Packages to install
 
