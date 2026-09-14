@@ -32,8 +32,8 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/bio724
   * [[Lunch Session 01: Github notes]] 
 * [[Class Session 02: Data import, data frame basics, and data types in R]]
 * [[Class Session 03: Introduction to ggplot2]]
-<!--  
 * [[Class Session 04: Indexing, filtering, grouping, and summarizing]]
+<!--  
 * [[Class Session 05: Data wrangling]]
 * [[Class Session 06: More ggplot2]]
 * [[Class Session 07: Advanced data wrangling]]
