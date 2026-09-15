@@ -27,8 +27,8 @@
 
 ## Data for class sessions
 
-* [`penguins.csv`](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/penguins.csv)
-* [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/seg_strain_table.csv) -- Data on yeast colony morphology, genotypes, and gene expression from Granek et al. 2013
+* [`penguins.csv`](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/data/penguins.csv)
+* [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/data/seg_strain_table.csv) -- Data on yeast colony morphology, genotypes, and gene expression from [Granek et al. 2013](http://dx.doi.org/10.1534/genetics.112.142067) (see the [complete data on Dryad](https://datadryad.org/dataset/doi:10.5061/dryad.mn71g).
 
 
 
@@ -44,5 +44,5 @@
 
 ## Problem Set
 
-* [Problem Set 04](https://bio724d.github.io/Bio724D_2025_2026/problem_set_04.html), **due 21 September 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 04](https://bio724d.github.io/Bio724D_2026_2027/problem_set_04.html), **due 20 September 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/templates/ProblemSet_template.qmd).
