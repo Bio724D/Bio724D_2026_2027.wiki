@@ -6,7 +6,7 @@
 
 ## Slides and Class notes
 
-* [Problem Set 03 Discussion Slides](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/docs/problemset_discussions/problemset_03_discussion.pdf)
+* [Problem Set 03 Discussion Slides](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/docs/problemset_discussions/04_problemset.pdf)
 
 
 * [Indexing and filtering slides](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/04_index%26filter.pdf)
