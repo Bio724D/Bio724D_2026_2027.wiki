@@ -28,7 +28,7 @@
 ## Data for class sessions
 
 * [`penguins.csv`](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/data/penguins.csv)
-* [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/data/seg_strain_table.csv) -- Data on yeast colony morphology, genotypes, and gene expression from [Granek et al. 2013](http://dx.doi.org/10.1534/genetics.112.142067) (see the [complete data on Dryad](https://datadryad.org/dataset/doi:10.5061/dryad.mn71g).
+* [seg_strain_table.csv](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/data/seg_strain_table.csv) -- Data on yeast colony morphology, genotypes, and gene expression from [Granek et al. 2013](http://dx.doi.org/10.1534/genetics.112.142067). For the complete data, see the [associated entry on Dryad](https://datadryad.org/dataset/doi:10.5061/dryad.mn71g).
 
 
 
