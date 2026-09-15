@@ -37,6 +37,9 @@
 
 * [R for Data Science 2e, Data Transformation](https://r4ds.hadley.nz/data-transform)
 * [R for Data Science 2e, Factors](https://r4ds.hadley.nz/factors)
+* dplyr articles:
+  * [Grouped data](https://dplyr.tidyverse.org/articles/grouping.html)
+  * [Per-operation grouping with .by/by](https://dplyr.tidyverse.org/reference/dplyr_by.html)
 
 
 ## Problem Set
