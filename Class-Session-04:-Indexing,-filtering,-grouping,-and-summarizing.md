@@ -13,7 +13,7 @@
 
    * [Quarto template for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/04_index&filter_template.qmd)
 
-   * [Quarto completed workbook for indexing and filtering notes](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/04_index_filter_complete.qmd)
+   * [Quarto completed workbook for indexing and filtering notes](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/04_index%26filter_complete.qmd)
 
 * [Grouping and summarizing notes](https://bio724d.github.io/Bio724D_2026_2027/grouping_summarizing.html)
 
