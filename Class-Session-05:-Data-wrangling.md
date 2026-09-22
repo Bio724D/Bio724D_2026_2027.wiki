@@ -15,23 +15,23 @@
 
 * [Quarto source: Data wrangling, part II, for merges and joins](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/05_data_wrangling/05_merge&join_template.qmd)
 
-<!--
+<!---
       * [Filled out Quarto source: Data wrangling, part II, for merges and joins](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/class_notes/05_data_wrangling/05_merge&join_complete.qmd)
---->
+-->
 
 
 ## Data and packages used in class
 
 * Weather data set
-  * [weatherAUS.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/weatherAUS.csv)
-  * [weather_locations.csv](https://github.com/Bio724D/Bio724D_2024_2025/blob/main/data/weather_locations.csv)
+  * [weatherAUS.csv](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/data/weatherAUS.csv)
+  * [weather_locations.csv](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/data/weather_locations.csv)
 
 * Small example data set
-  * [small-messy-data.csv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/small-messy-data.csv)
+  * [small-messy-data.csv](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/data/small-messy-data.csv)
 
 * Spellman 1998 yeast gene expression data
-  * [spellman-1998-expression.tsv](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/spellman-1998-expression.tsv)
-  * [go_slim_mapping.tab](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/data/go_slim_mapping.tab)
+  * [spellman-1998-expression.tsv](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/data/spellman-1998-expression.tsv)
+  * [go_slim_mapping.tab](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/data/go_slim_mapping.tab)
   
 
 ## Readings
@@ -42,5 +42,7 @@
 
 ## Problem Set
 
-* [Problem Set 05](https://bio724d.github.io/Bio724D_2025_2026/problem_set_05.html), **due 28 September 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
+<!---
+* [Problem Set 05](https://bio724d.github.io/Bio724D_2026_2027/problem_set_05.html), **due 27 September 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/templates/ProblemSet_template.qmd).
+-->
