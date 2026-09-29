@@ -24,10 +24,7 @@
 * ggmagnify -- magnified insets; https://github.com/hughjonesd/ggmagnify
 * ggrepel -- for annotation/labeling; https://ggrepel.slowkow.com/
 * GGally -- ggpairs; https://ggobi.github.io/ggally/articles/ggpairs.html
-
-
-* plotly -- interactive plots
-* ggtree and ape -- tree building
+* plotly -- interactive plots; https://plotly.com/ggplot2/
 * gt -- publication-ready tables
 
 ### Data
