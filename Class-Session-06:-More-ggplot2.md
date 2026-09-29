@@ -17,8 +17,6 @@
 
 ## Data and packages used in class
 
-* [Gallery of ggplot2 extensions](https://exts.ggplot2.tidyverse.org/gallery/)
-
 ### Packages
 
 * ggmagnify -- magnified insets; https://github.com/hughjonesd/ggmagnify
@@ -43,6 +41,7 @@
 ## Readings
 
 * Read the chapter ["Annotations"](https://ggplot2-book.org/annotations) in the draft version of "ggplot2: Elegant Graphics for Data Analysis (3e)" 
+* [Gallery of ggplot2 extensions](https://exts.ggplot2.tidyverse.org/gallery/)
 
 
 ## Problem Set
