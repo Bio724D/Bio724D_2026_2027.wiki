@@ -12,7 +12,7 @@
 
 * [Slides: good and bad data visualization](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/slides/06_dataviz_hist&bad.pdf)
 
-* [Notes: More ggplot2](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/docs/06_more_ggplot2.html)
+* [Notes: More ggplot2]((https://bio724d.github.io/Bio724D_2025_2026/06_more_ggplot2.html)
 
 
 ## Data and packages used in class
