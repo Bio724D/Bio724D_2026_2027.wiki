@@ -49,6 +49,8 @@
 
 ### Example figures discussed in Data Lunch
 
+* [Slide deck of example figures](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/slides_bio724_fall_final_project_examples.pdf)
+
 * Figure 1 from Tye SP, Fey SB, Gibert JP, Siepielski AM. Predator mass mortality events restructure food webs through trophic decoupling. Nature. 2024 Feb;626(7998):335-340. doi: 10.1038/s41586-023-06931-7. Epub 2024 Jan 17. PMID: 38233526.  
 
 * Figure 4 from Pastor MM, Darnell CL, Vreugdenhil A, Schmid AK. Rapid rewiring of an archaeal transcription factor function via flexible cis-trans interactions. Mol Biol Cell. 2025 Jul 1;36(7):ar86. doi: 10.1091/mbc.E24-11-0505. Epub 2025 May 21. PMID: 40397565; PMCID: PMC12260171.
