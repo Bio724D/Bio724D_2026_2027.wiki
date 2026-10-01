@@ -44,15 +44,15 @@ See the [Schedule](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/bio724
 * [[Class Session 12: Introduction to SQL]]
 * [[Class Session 13: More SQL]] 
 
-
+-->
 
 
 #### Final Project: Fall 2026
 * [[Fall 2026: Final Project Description]] 
 
 
-
-### Spring 2026
+<!--  
+### Spring 2027
 
 * [[Setting up virtual machines, introduction to Unix]]
 * [[Class Session 14: Getting started with Unix]]
