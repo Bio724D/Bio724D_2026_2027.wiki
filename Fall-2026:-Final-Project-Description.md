@@ -13,7 +13,7 @@
 **Project goal:** Successfully recreate the figure in a Quarto document
 
 
-### Instructions/ Criteria:
+### Instructions/Criteria for the Final Project Proposal
 
 * Make sure to include your Name and NetID at the top of your document
 
@@ -36,6 +36,15 @@
   - On a scale from 1 to 10 rate how challenging you anticipate the data wrangling steps required will be; similarly on a scale of  1 to 10 rate how hard you anticipate creating the visualization will be.
 
 * Upload your written proposal document to your student GitHub repository.
+
+### Instructions/Criteria for the Final Project
+
+* Submit a readable and professionally presentable Quarto document (and knit HTML) that reproduces the figure(s) proposed
+
+* Having completed the data wrangling and visualization tasks required to produce the figure, re-rate the level of difficulty/challenge relative to your estimates at the proposal stage
+
+* Evaluate and discuss your estimate of the "reproducibility" of the key findings and figures of the paper you chose.  
+
 
 
 ### Example figures discussed in Data Lunch
