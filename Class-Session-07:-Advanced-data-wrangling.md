@@ -11,6 +11,8 @@
 
   * [Link to earlier notes on loading files with non-standard encodings](https://bio724d.github.io/Bio724D_2026_2027/02_import_basic_dplyr_template.html#interactive-data-import-in-rstudio)
 
+   * [Data wrangling challeng: annotated notes](https://bio724d.github.io/Bio724D_2026_2027/07_advanced_data_wrangling_annotated.html)
+
 
 ## Data
 
