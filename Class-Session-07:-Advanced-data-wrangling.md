@@ -6,14 +6,9 @@
 
 ## Slides and class notes
 
-* [Problem Set 06 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251007_problemset_06_discussion.pdf)
 
-* [Notes: Data wrangling challenge](https://bio724d.github.io/Bio724D_2025_2026/07_advanced_data_wrangling_template.html)
+* [Notes: Data wrangling challenge](https://bio724d.github.io/Bio724D_2026_2027/07_advanced_data_wrangling_template.html)
 
-* [Annotated notes on the data wrangling challenge](https://bio724d.github.io/Bio724D_2025_2026/07_advanced_data_wrangling_annotated.html)
- 
-
-* [Live Class Notes](https://hackmd.io/gGWiVwz9Q2GjQ-VEHTXJlQ)
 
 ## Data
 
@@ -32,5 +27,5 @@
 
 ## Problem Set
 
-* [Problem Set 07](https://bio724d.github.io/Bio724D_2025_2026/problem_set_07.html), **due 12 October 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 07](https://bio724d.github.io/Bio724D_2026_2027/problem_set_07.html), **due 11 October 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/templates/ProblemSet_template.qmd).
