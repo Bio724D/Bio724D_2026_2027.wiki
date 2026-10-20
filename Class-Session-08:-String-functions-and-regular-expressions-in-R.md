@@ -40,7 +40,7 @@
 
 ## Problem Set
 
-* [Problem Set 08](https://bio724d.github.io/Bio724D_2026_2027/problem_set_08.html), **due 25 October 2025**
+* [Problem Set 08](https://bio724d.github.io/Bio724D_2026_2027/problem_set_08.html), **due 25 October 2026**
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/templates/ProblemSet_template.qmd).
 
 * Read [The Jabberwocky](https://www.poetryfoundation.org/poems/42916/jabberwocky) by Lewis Carroll. We encourage you to read it aloud.
