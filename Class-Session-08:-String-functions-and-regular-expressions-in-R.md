@@ -7,28 +7,21 @@
 
 
 ## Slides and class notes
-* [Spencer Rhea - Data Lunch Slides](https://docs.google.com/presentation/d/1KHOcJwCwXMTw9FiZeastKzMY1lzXcpMrvXOrBT8-5Kk/edit?usp=sharing)
 
-* [Problem Set 07 Discussion](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251021_problemset_07_discussion.pdf)
+* [String basics](https://bio724d.github.io/Bio724D_2026_2027/08_string_basics.html)
 
-* [String basics](https://bio724d.github.io/Bio724D_2025_2026/08_string_basics.html)
-
-* [Regex basics notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/08_string_basics/08_regex.qmd)
-
-* [Regex basics completed notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/08_string_basics/08_regex_complete.qmd)
+* [Regex basics notebook](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/08_string_basics/08_regex.qmd)
 
 * [stringr cheatsheet](https://github.com/rstudio/cheatsheets/blob/main/strings.pdf)
 
 
-* [Live Class Notes](https://hackmd.io/6O-9I4meTXuCaGNTLFK4tA)
-
 ## Data
 
-* [cat_in_hat_excerpt.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/cat_in_hat_excerpt.txt)
+* [cat_in_hat_excerpt.txt](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/refs/heads/main/data/cat_in_hat_excerpt.txt)
 
-* [Passenger pigeon, mitochondrial genome](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/EctMig_mt.fasta)
+* [Passenger pigeon, mitochondrial genome](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/refs/heads/main/data/EctMig_mt.fasta)
 
-* [Coelacanth proteins](https://github.com/Bio724D/Bio724D_2025_2026/raw/refs/heads/main/data/LatCha_protein.fasta)
+* [Coelacanth proteins](https://github.com/Bio724D/Bio724D_2026_2027/raw/refs/heads/main/data/LatCha_protein.fasta)
 
 
 ## Readings
@@ -47,8 +40,8 @@
 
 ## Problem Set
 
-* [Problem Set 08](https://bio724d.github.io/Bio724D_2025_2026/problem_set_08.html), **due 26 October 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 08](https://bio724d.github.io/Bio724D_2026_2027/problem_set_08.html), **due 25 October 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/templates/ProblemSet_template.qmd).
 
 * Read [The Jabberwocky](https://www.poetryfoundation.org/poems/42916/jabberwocky) by Lewis Carroll. We encourage you to read it aloud.
 
