@@ -31,8 +31,6 @@
 
 * [Regular expressions](https://stringr.tidyverse.org/articles/regular-expressions.html)
 
-* [R for Data Science 2e, For loops in Base R](https://r4ds.hadley.nz/base-r#for-loops)
-
 * [Advanced R, Control Flow](https://adv-r.hadley.nz/control-flow.html)
 
 * [R for Data Science 2e, Functions](https://r4ds.hadley.nz/functions)
