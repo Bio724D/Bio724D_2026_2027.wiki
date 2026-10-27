@@ -33,8 +33,6 @@
 ## Readings
 
 
-* [R for Data Science 2e, For loops in Base R](https://r4ds.hadley.nz/base-R.html#for-loops)
-
 * [Advanced R, Control Flow](https://adv-r.hadley.nz/control-flow.html)
 
 * [R for Data Science 2e, Functions](https://r4ds.hadley.nz/functions)
@@ -42,7 +40,7 @@
 
 ## Problem Set
 
-* [Problem Set 09](https://bio724d.github.io/Bio724D_2026_2027/problem_set_09.html), **due 01 November 2025**
+* [Problem Set 09](https://bio724d.github.io/Bio724D_2026_2027/problem_set_09.html), **due 01 November 2026**
    * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
 
 
