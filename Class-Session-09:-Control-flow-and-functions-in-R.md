@@ -13,7 +13,6 @@
 
 * [Control flow and functions, example application](https://bio724d.github.io/Bio724D_2026_2027/09_application_of_controlflow_and_functions.html)
 
-   * [Poem analysis, in class](https://bio724d.github.io/Bio724D_2026_2027/poems_analysis_inclass.html)
 
 
 
