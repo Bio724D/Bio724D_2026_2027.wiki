@@ -8,14 +8,8 @@
 
 ## Slides and class notes
 
-* [Problem Set 09 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251104_problemset_09_discussion.pdf)
 
-* [Problem Set 09 Completed Example](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/ProblemSet_09_Completed_Example.qmd)
-
-* [Live Notes](https://hackmd.io/a5qIaRWUSYObu_UwSDTByg)
-
-
-* [Advanced control flow and functions, part 1](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/10_advanced_func_and_flow/adv_f%26f_part_1.qmd)
+* [Advanced control flow and functions, part 1](https://github.com/Bio724D/Bio724D_2025_2026/10_advanced_func_flow_part1.html)
 
 * [Advanced control flow and functions, part 2](https://bio724d.github.io/Bio724D_2025_2026/10_advanced_func_flow_part2.html)
 
