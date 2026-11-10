@@ -11,8 +11,9 @@
 * Date-Time
     * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/11_datetime.pdf)
     * [Class Notebook: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/13_slides_mapplotting/11_datetime_notebook.qmd)
+<!--
     * [Completed Notebook: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/13_slides_mapplotting/11_datetime_complete.qmd)
-
+<--
 * Maps
     * [Slides: Maps](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/13_mapping.pdf)
     * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2026_2027/13_making_maps.html)
