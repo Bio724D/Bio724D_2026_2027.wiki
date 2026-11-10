@@ -10,6 +10,7 @@
 
 * Date-Time
     * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/11_datetime.pdf)
+    * [Lubridate Cheatsheet](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/13_slides_mapplotting/lubridate.pdf)
     * [Class Notebook: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/13_slides_mapplotting/11_datetime_notebook.qmd)
 <!--
     * [Completed Notebook: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/13_slides_mapplotting/11_datetime_complete.qmd)
