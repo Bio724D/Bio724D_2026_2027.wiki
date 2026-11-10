@@ -8,25 +8,21 @@
 
 ## Slides and other materials
 
-* [Problem Set 10 Discussion](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251111_problemset_10_discussion.pdf)
-
-* [Live notes](https://hackmd.io/I3WZ7-CzQuCGKcT7Gachlw?view)
-
 * Date-Time
-    * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/11_datetime.pdf)
-    * [Class Notebook: Date-Time](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/13_slides_mapplotting/11_datetime_notebook.qmd)
-    * [Completed Notebook: Date-Time](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/13_slides_mapplotting/11_datetime_complete.qmd)
+    * [Slides: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/11_datetime.pdf)
+    * [Class Notebook: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/13_slides_mapplotting/11_datetime_notebook.qmd)
+    * [Completed Notebook: Date-Time](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/13_slides_mapplotting/11_datetime_complete.qmd)
 
 * Maps
-    * [Slides: Maps](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_mapping.pdf)
-    * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2025_2026/13_making_maps.html)
-        * [Quarto document for making maps in R](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/class_notes/13_slides_mapplotting/13_making_maps.qmd)
+    * [Slides: Maps](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/13_mapping.pdf)
+    * [Class Notes: Maps](https://bio724d.github.io/Bio724D_2026_2027/13_making_maps.html)
+        * [Quarto document for making maps in R](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/class_notes/13_slides_mapplotting/13_making_maps.qmd)
 
 
 ## Data used in notebooks
 
   * Mapping shape files -- [1:10m Country, State, and County Boundaries from Natural Earth](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
-  * [nc_snouter_sites.tsv](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/refs/heads/main/data/nc_snouter_sites.tsv) -- A TSV file of North Carolina Blue [Snouter](https://find.library.duke.edu/catalog/DUKE002166756) citing locations.
+  * [nc_snouter_sites.tsv](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/refs/heads/main/data/nc_snouter_sites.tsv) -- A TSV file of North Carolina Blue [Snouter](https://find.library.duke.edu/catalog/DUKE002166756) citing locations.
    
 
 ## Readings and videos
