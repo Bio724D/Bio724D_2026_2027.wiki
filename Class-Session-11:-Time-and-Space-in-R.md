@@ -33,6 +33,8 @@
 
 * Tutorials linked on the [`sf` package web page](https://r-spatial.github.io/sf/index.html)
 
+* [Coordinate systems, map projections, and transformations](https://doc.esri.com/en/arcgis-pro/latest/help/mapping/properties/coordinate-systems-and-projections.html) -- an introduction from the makers of ArcGIS
+
 * [Mapping Resources at Duke CVDS](https://guides.library.duke.edu/r-geospatial)
 
 * Books on mapping and geospatial data in R
