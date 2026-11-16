@@ -21,21 +21,18 @@
 
 ## Slides and other materials
 
-* [Discussion Slides - Final Semester Reminders](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251118_Final_Class_Reminders.pdf)
 
-* [Live Notes](https://hackmd.io/WY0KfcPaRoa6FRo0alfqVw?view)
+* [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/slides/12_sql_1.pdf)
 
-* [Slides: Introduction to SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/12_sql_1.pdf)
+* [Quarto document for class: Introduction to SQL](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/docs/12_SQL_intro_notebook.qmd)
 
-* [Quarto document for class: Introduction to SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_intro_notebook.qmd)
-
- * [Quarto document completed version](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_intro_complete.qmd)
+ * [Quarto document completed version](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/docs/12_SQL_intro_complete.qmd)
 
 
 
 * Data used in notebook
    
-   * [birding.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/birding.db)
+   * [birding.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/data/birding.db)
 
 
 ## Readings and videos
@@ -46,8 +43,8 @@
 
 ## Problem Set
 
-* [Problem Set 11](https://bio724d.github.io/Bio724D_2025_2026/problem_set_11.html), **due 23 November 2025**
-   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/templates/ProblemSet_template.qmd).
+* [Problem Set 11](https://bio724d.github.io/Bio724D_2026_2027/problem_set_11.html), **due 22 November 2025**
+   * Please use the [ProblemSet_template.qmd](https://github.com/Bio724D/Bio724D_2026_2027/raw/main/templates/ProblemSet_template.qmd).
 
 
 
