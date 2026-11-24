@@ -1,7 +1,6 @@
 ## Learning goals
 
 * Learn how to update a relational database:
-  
   * Create a data base
   * Modify a database: add and remove rows, update specific values
   * Impose column and foreign key constraints
@@ -20,9 +19,9 @@
 
 * [Slides: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_sql_2.pdf)
 
-* [Class notebook: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/13_SQL_02_notebook.qmd)
+* [Class notebook: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/13_SQL_2_notebook.qmd)
   
-* [Complete notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/13_SQL_02_complete.qmd)
+* [Complete notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/13_SQL_2_complete.qmd)
 
 * [zip folder with files and notebook to build the database](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/docs/13_build_database.zip)
  
