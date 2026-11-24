@@ -17,13 +17,13 @@
 
 ## Slides and other materials
 
-* [Slides: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_sql_2.pdf)
+* [Slides: More SQL](https://github.com/Bio724D/Bio724D_2026_2026/blob/main/slides/13_sql_2.pdf)
 
-* [Class notebook: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/13_SQL_2_notebook.qmd)
+* [Class notebook: More SQL](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/docs/13_SQL_2_notebook.qmd)
   
-* [Complete notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/13_SQL_2_complete.qmd)
+* [Complete notebook](https://github.com/Bio724D/Bio724D_2026_2027/blob/main/docs/13_SQL_2_complete.qmd)
 
-* [zip folder with files and notebook to build the database](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/docs/13_build_database.zip)
+* [zip folder with files and notebook to build the database](https://raw.githubusercontent.com/Bio724D/Bio724D_2026_2027/main/docs/13_build_database.zip)
  
 * [Countries shapefile ("Download Countries")](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
   
