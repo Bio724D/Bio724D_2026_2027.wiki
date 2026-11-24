@@ -18,26 +18,15 @@
 
 ## Slides and other materials
 
-* [Live Notes](https://hackmd.io/Uicrmsq3RDCCTgPmosKu5w?view)
-
 * [Slides: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/slides/13_sql_2.key)
 
-* [Problem Set 11 Discussion Slides](https://github.com/Bio724D/Bio724D_2025_2026/raw/main/docs/problemset_discussions/20251111_problemset_11_discussion.pdf)
+* [Class notebook: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/13_SQL_02_notebook.qmd)
+  
+* [Complete notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/13_SQL_02_complete.qmd)
 
-
-* [Class Notebook: More SQL](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_02_notebook.qmd)
-  * [Complete Notebook](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/12_SQL_02_complete.qmd)
-
-
-* Data used in notebook
-   
-   * [birding.db](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/data/birding.db)
-   * [kayla's observations](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/kw_ebird_mod.csv)
-   * [greg's observations](https://github.com/Bio724D/Bio724D_2025_2026/blob/main/docs/gw_observations.csv)
-
+* [zip folder with files and notebook to build the database](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/docs/13_build_database.zip)
+ 
 * [Countries shapefile ("Download Countries")](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
-
-* [newer birding.db for mapping](https://raw.githubusercontent.com/Bio724D/Bio724D_2025_2026/main/slides/birding.db)
   
 ## Readings and videos
 
